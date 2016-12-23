@@ -76,4 +76,4 @@ An example bibliography is provided in **biblio.bib** - don't forget to replace 
 
 ## Further settings
 
-You can change anything within **Document.tex** - it's a standard \LaTeX file! Should you need even more flexibility, please remember that you can also edit **build.sh** - for example, to add some preprocessing.
+You can change anything within **Document.tex** - it's a standard LaTeX file! Should you need even more flexibility, please remember that you can also edit **build.sh** - for example, to add some preprocessing.
