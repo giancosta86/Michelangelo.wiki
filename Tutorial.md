@@ -115,6 +115,6 @@ You can change anything within **Document.tex** - it's a standard LaTeX file!
 
 Michelangelo is just a Docker image - and its **michelangelo** script just creates a container in a smart way - which can be customized in many ways. To know more about Docker, please consult:
 
-* My [Introduction to Docker](http://www.slideshare.net/giancosta86/introduction-to-docker-43302266) on SlideShare
+* My [Introduction to Docker](https://speakerdeck.com/giancosta86/introduction-to-docker) on SpeakerDeck
 
 * [Docker's documentation](https://docs.docker.com/)
